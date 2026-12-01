@@ -1,0 +1,6 @@
+numpy
+matplotlib
+ipykernel
+qiskit
+qiskit-aer
+pylatexenc
