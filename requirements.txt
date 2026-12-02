@@ -1,6 +1,8 @@
-numpy
-matplotlib
 ipykernel
+matplotlib
+notebook
+numpy
+pillow
+pylatexenc
 qiskit
 qiskit-aer
-pylatexenc
