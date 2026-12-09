@@ -13,7 +13,7 @@ python -m pip install -r requirements.txt
 jupyter notebook Quantum_Sonar_Simulator.ipynb
 ```
 
-Keep the `sprites/` and folder and the `requirements.txt` file inside the directory with the Jupyter notebook. Hardware comparison is optional and requires IBM Quantum Composer access.
+Keep the `sprites/` folder and the `requirements.txt` file inside the directory with the Jupyter notebook. Hardware comparison is optional and requires IBM Quantum Composer access.
 
 ## Hypothesis
 
@@ -28,3 +28,9 @@ Grover amplification should make hidden ship cells more likely to appear among t
 ## Expected results
 
 The notebook visualizes the board, measurement probabilities, pings, and quantum circuits, and supports comparing simulator and hardware counts. Ship placement and measured counts vary between runs; no particular coordinates or hit outcome is guaranteed.
+
+## Saved Results & Findings
+
+Pre-executed hardware benchmark runs across three IBM Heron r2 processors (`ibm_marrakesh`, `ibm_fez`, and `ibm_kingston`) and a full comparison against the hypothesis are archived in `Results/`:
+- `Results/Findings_and_Hypothesis_Analysis.md` — Cross-run breakdown and NISQ noise threshold analysis.
+- `Results/Composer_Scenarios/` — Locked PDF exports of each simulator vs. IBM Quantum Composer run.
